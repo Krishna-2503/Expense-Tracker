@@ -1,0 +1,235 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 20px 20px;
+    border: rgb(158, 80, 93) solid 20px;
+    border-radius: 50px;
+    background-color: #b37e7e;
+
+}
+
+/*  Dashboard  */
+
+.hero {
+    background-color: rgb(21, 146, 146);
+    padding: 20px;
+    border-radius:20px;
+    
+}
+
+#records {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+#cards-expense,
+#cards-totalincome,
+#cards-balance {
+    border-radius: 25px;
+    background-color: rgb(200, 211, 214);
+    flex: 1;
+    padding:25px;
+    margin: 15px;
+}
+
+#cards-totalincome {
+    border-left: green solid 20px;
+}
+
+#cards-expense {
+    border-left: red solid 20px;
+}
+
+#cards-balance {
+    border-left: blue solid 20px;
+}
+
+/*  Form and their inputs */
+
+#expenseForm {
+    margin: 10px;
+    padding: 10px;
+    display: grid;
+    margin-top: 20px;
+}
+
+.form h2 {
+    margin-bottom: 20px;
+
+}
+
+form button {
+
+    width: 100%;
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+
+}
+
+form button:hover {
+
+    background: #1d4ed8;
+
+}
+
+/* pie graph */
+.chart-container{
+    width: 400px;
+    height: 400px;
+    margin: auto;
+}
+
+#pieChart{
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* all transation  */
+
+#table {
+    justify-content: space-between;
+    border-collapse: collapse;
+    background: rgb(197, 177, 177);
+    overflow: hidden;
+    width: 100%;
+}
+
+thead {
+
+    background: #3704af;
+    color: white;
+    width: 100%;
+
+}
+
+th,
+td {
+
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ac1212;
+
+}
+
+tbody tr:hover {
+
+    background: #809bcf;
+
+}
+
+input,
+select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 15px;
+    font-size: 18px;
+    border: 1px solid #a01b1b;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.deleteBtn {
+
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+.deleteBtn:hover {
+
+    background: #dc2626;
+
+}
+/* Responsive */
+
+@media(max-width:768px){
+
+    body{
+
+        border-width:10px;
+        padding:15px;
+
+    }
+
+    #records{
+
+        flex-direction:column;
+
+    }
+
+    .chart-container{
+
+        max-width:300px;
+        height:300px;
+
+    }
+
+    th,
+    td{
+
+        font-size:14px;
+        padding:10px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    body{
+
+        border-width:5px;
+        border-radius:15px;
+        padding:10px;
+
+    }
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    h2{
+
+        font-size:20px;
+
+    }
+
+    h3{
+
+        font-size:16px;
+
+    }
+
+    input,
+    select,
+    button{
+
+        font-size:16px;
+
+    }
+
+    .chart-container{
+
+        max-width:250px;
+        height:250px;
+
+    }
+}

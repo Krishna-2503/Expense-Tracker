@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dashboard-->
+
+    <section class="hero">
+        <h1>Dashboard</h1>
+        <h3>Expense Tracker</h3>
+    </section>
+
+
+    <section id="records">
+        <div id="cards-totalincome">
+            <h2>Total income</h2>
+            <h2 id="income">₹0.00</h2>
+        </div>
+
+
+        <div id="cards-expense">
+            <h2>Expense</h2>
+            <h2 id="expense">₹0.00</h2>
+        </div>
+
+
+        <div id="cards-balance">
+            <h2>Balance</h2>
+            <h2 id="balance">₹0.00</h2>
+        </div>
+    </section>
+
+    <!-- Form and their inputs -->
+
+    <form id="expenseForm">
+
+        <h2>➕ Add Transaction</h2>
+        <br>
+
+        <h3>Enter Title</h3>
+        <input type="text" id="title" placeholder="Title" required>
+
+        <h3>Amount</h3>
+        <input type="number" id="amount" placeholder="Amount" required>
+
+        <h3>Type</h3>
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <h3>Category</h3>
+        <select id="category">
+            <option>Food </option>
+            <option>Shopping</option>
+            <option>Transport</option>
+            <option>Bills</option>
+            <option>Salary</option>
+            <option>Others</option>
+        </select>
+
+        <h3>Date</h3>
+        <input type="date" id="date">
+
+        <br>
+
+        <button type="submit">Add Transaction</button>
+
+    </form>
+    <!-- graph -->
+
+    <div class="chart-container">
+        <canvas id="pieChart"></canvas>
+    </div>
+
+    <!-- all transation -->
+
+    <h2>Recent Transactions</h2>
+
+    <table id="table">
+
+        <thead>
+
+            <tr>
+
+                <th>Title</th>
+                <th>Category</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Delete</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="transactionList">
+
+        </tbody>
+
+    </table>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</html>
